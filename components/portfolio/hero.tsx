@@ -6,7 +6,7 @@ import { useTypewriter } from '@/hooks/use-typewriter'
 
 const HeroCanvas = dynamic(() => import('./hero-canvas'), { ssr: false })
 
-const roles = ['AI Engineer', 'Automation Specialist', 'UI/UX Designer']
+const roles = ['SaaS Software Engineer', 'AI Engineer', 'Automation Specialist', 'UI/UX Designer']
 
 export function Hero() {
   const text = useTypewriter(roles)
@@ -44,7 +44,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-5 font-display text-2xl font-medium text-foreground/90 sm:text-3xl" aria-live="polite">
-            <span className="sr-only">AI Engineer, Automation Specialist, and UI/UX Designer</span>
+            <span className="sr-only">SaaS Software Engineer, AI Engineer, Automation Specialist, and UI/UX Designer</span>
             <span aria-hidden="true">
               <span className="font-mono text-cyan">{'> '}</span>
               {text}

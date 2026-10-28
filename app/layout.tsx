@@ -23,6 +23,7 @@ export const metadata: Metadata = {
     'MLOps',
     'n8n',
     'UI/UX Designer',
+    'SaaS Software Engineer',
   ],
   openGraph: {
     title: 'Hazem Gamal Tharwat — Hazem.AI',
