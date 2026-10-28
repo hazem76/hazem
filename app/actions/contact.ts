@@ -30,7 +30,6 @@ export async function submitContact(_prev: ContactState, formData: FormData): Pr
   }
 
   // Delivery hook: plug in an email provider (e.g. Resend) or a database insert here.
-  await new Promise((r) => setTimeout(r, 600))
 
   return {
     status: 'success',
