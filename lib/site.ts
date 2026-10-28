@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: 'Hazem Gamal Tharwat',
   email: 'hazem.gamal.tharwat@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/hazem-gamal-tharwat',
+  linkedin: 'https://www.linkedin.com/in/hazem-gamaall',
   github: 'https://github.com/hazemgamal',
   resume: '/Hazem-Gamal-Tharwat-Resume.pdf',
 }
