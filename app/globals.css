@@ -240,7 +240,7 @@
   display: grid;
   place-items: center;
   overflow: hidden;
-  background-image: linear-gradient(180deg, rgb(135 14 31 / .5), #08090b 92%), url('/photo-cutout.svg');
+  background-image: linear-gradient(180deg, rgb(135 14 31 / .16), rgb(8 9 11 / .4) 92%), url('https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-11-22%20at%209.15.27%20AM-proGLtDuD5s0fl8VXWyWDztFoO3jRa.jpeg');
   background-size: cover, auto 112%;
   background-position: center, center 46%;
   background-repeat: no-repeat;
