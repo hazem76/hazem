@@ -49,8 +49,8 @@ export function About() {
             <p className="text-pretty">
               {'My enterprise experience spans telecom and services giants, where I built '}
               <span className="text-cyan">RAG pipelines</span>
-              {', semantic search over vector databases, and MLflow-driven MLOps — deployed on '}
-              <span className="text-cyan">Azure, Docker and Kubernetes</span>
+              {', semantic search over vector databases, and MLflow-driven MLOps — with experience across '}
+              <span className="text-cyan">Azure, AWS, IBM, Docker and Kubernetes</span>
               {' infrastructure — and connected everything with '}
               <span className="text-cyan">n8n and Bonita BPM</span>
               {' automation.'}
