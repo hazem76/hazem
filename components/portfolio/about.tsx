@@ -5,7 +5,7 @@ const pillars = [
   {
     icon: BrainCircuit,
     title: 'AI Pipelines',
-    body: 'RAG architectures, vector databases, and MLflow-tracked model lifecycles built for production.',
+    body: 'RAG architectures, graph neural networks (GNNs), vector databases, and MLflow-tracked model lifecycles built for production.'
   },
   {
     icon: CloudCog,
@@ -19,8 +19,8 @@ const pillars = [
   },
   {
     icon: PenTool,
-    title: 'Human-Centered UX',
-    body: 'Postgraduate UI/UX training ensures every system is usable, accessible, and intuitive.',
+    title: 'Software Development',
+    body: 'Full-stack applications and websites built with a focus on usability, accessibility, and intuitive design.'
   },
 ]
 
