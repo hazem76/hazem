@@ -1,4 +1,4 @@
-import { BrainCircuit, CloudCog, PenTool, Workflow } from 'lucide-react'
+import { BrainCircuit, CloudCog, Code2, Workflow } from 'lucide-react'
 import { SectionHeading } from './section-heading'
 
 const pillars = [
@@ -18,7 +18,7 @@ const pillars = [
     body: 'n8n and Bonita BPM workflows that turn manual operations into reliable, event-driven systems.',
   },
   {
-    icon: PenTool,
+    icon: Code2,
     title: 'Software Development',
     body: 'Full-stack applications and websites built with a focus on usability, accessibility, and intuitive design.'
   },
