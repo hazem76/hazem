@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, type KeyboardEvent } from 'react'
-import { BrainCircuit, CloudCog, PenTool, Workflow, type LucideIcon } from 'lucide-react'
+import { BrainCircuit, CloudCog, Code2, Workflow, type LucideIcon } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { SectionHeading } from './section-heading'
 
@@ -18,9 +18,11 @@ const categories: Category[] = [
     id: 'ai',
     label: 'AI & MLOps',
     icon: BrainCircuit,
-    summary: 'Designing retrieval-augmented systems and managing the full model lifecycle.',
+    summary: 'Building retrieval-augmented and graph-based AI systems while managing the full model lifecycle.',
     skills: [
       { name: 'RAG', detail: 'Retrieval-augmented generation pipelines' },
+      { name: 'Graph Neural Networks (GNNs)', detail: 'Graph-based machine learning' },
+      { name: 'IBM Watson', detail: 'AI services and solutions' },
       { name: 'Vector Databases', detail: 'Embedding storage & ANN indexing' },
       { name: 'Semantic Search', detail: 'Meaning-based retrieval & reranking' },
       { name: 'MLflow', detail: 'Experiment tracking & model registry' },
@@ -34,6 +36,7 @@ const categories: Category[] = [
     summary: 'Running resilient, observable workloads across containerized cloud environments.',
     skills: [
       { name: 'Microsoft Azure', detail: 'Cloud services & deployments' },
+      { name: 'Amazon Web Services (AWS)', detail: 'Cloud services & deployments' },
       { name: 'Docker', detail: 'Reproducible containerized builds' },
       { name: 'Kubernetes', detail: 'Orchestration & scaling' },
       { name: 'OpenTelemetry', detail: 'Traces, metrics & observability' },
@@ -53,15 +56,15 @@ const categories: Category[] = [
     ],
   },
   {
-    id: 'design',
-    label: 'Product Design & UI/UX',
-    icon: PenTool,
-    summary: 'Translating complex technical systems into clear, accessible user experiences.',
+    id: 'development',
+    label: 'Software Development',
+    icon: Code2,
+    summary: 'Building full-stack applications and websites from interface to backend.',
     skills: [
-      { name: 'Figma', detail: 'Interface design & prototyping' },
-      { name: 'Wireframing', detail: 'Low to high-fidelity flows' },
-      { name: 'Information Architecture', detail: 'Structure, navigation & content' },
-      { name: 'WCAG Accessibility', detail: 'Inclusive, standards-compliant UI' },
+      { name: 'Full-Stack Development', detail: 'End-to-end apps and websites' },
+      { name: 'Next.js & React', detail: 'Modern web application development' },
+      { name: 'TypeScript', detail: 'Typed, maintainable application code' },
+      { name: 'Responsive UI', detail: 'Accessible layouts across screen sizes' },
     ],
   },
 ]
