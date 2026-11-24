@@ -22,7 +22,6 @@ const categories: Category[] = [
     skills: [
       { name: 'RAG', detail: 'Retrieval-augmented generation pipelines' },
       { name: 'Graph Neural Networks (GNNs)', detail: 'Graph-based machine learning' },
-      { name: 'IBM Watson', detail: 'AI services and solutions' },
       { name: 'Vector Databases', detail: 'Embedding storage & ANN indexing' },
       { name: 'Semantic Search', detail: 'Meaning-based retrieval & reranking' },
       { name: 'MLflow', detail: 'Experiment tracking & model registry' },
@@ -37,6 +36,7 @@ const categories: Category[] = [
     skills: [
       { name: 'Microsoft Azure', detail: 'Cloud services & deployments' },
       { name: 'Amazon Web Services (AWS)', detail: 'Cloud services & deployments' },
+      { name: 'IBM Watson', detail: 'Cloud-based AI services' },
       { name: 'Docker', detail: 'Reproducible containerized builds' },
       { name: 'Kubernetes', detail: 'Orchestration & scaling' },
       { name: 'OpenTelemetry', detail: 'Traces, metrics & observability' },
