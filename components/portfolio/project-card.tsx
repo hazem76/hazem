@@ -9,6 +9,7 @@ export type Project = {
   tag: string
   title: string
   description: string
+  highlights?: string[]
   pipeline: string[]
   stack: string[]
   metric: { value: string; label: string }
@@ -53,6 +54,13 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
         {project.title}
       </h3>
       <p className="relative mt-3 leading-relaxed text-muted-foreground text-pretty">{project.description}</p>
+      {project.highlights?.length ? (
+        <ul className="relative mt-4 flex list-disc flex-col gap-2 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-cyan">
+          {project.highlights.map((highlight) => (
+            <li key={highlight}>{highlight}</li>
+          ))}
+        </ul>
+      ) : null}
 
       <ol
         aria-label="Pipeline"

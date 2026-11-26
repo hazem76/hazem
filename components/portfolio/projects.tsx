@@ -7,23 +7,32 @@ import { ProjectCard, type Project } from './project-card'
 const projects: Project[] = [
   {
     icon: BotMessageSquare,
-    tag: 'Generative AI · RAG',
-    title: 'Customer Support RAG Chatbot',
+    tag: 'AMIT Learning · May 2026',
+    title: 'Customer Support RAG-Powered Intelligent Chatbot',
     description:
-      'End-to-end Retrieval-Augmented Generation pipeline using semantic search and vector embeddings to cut ticket resolution time.',
-    pipeline: ['Ingest docs', 'Embed', 'Vector search', 'LLM answer'],
-    stack: ['LangChain', 'Vector DB', 'Embeddings', 'Python', 'FastAPI'],
-    metric: { value: 'RAG', label: 'grounded answers' },
+      'An end-to-end Python RAG assistant that grounds support responses in a curated documentation corpus.',
+    highlights: [
+      'Parsed documentation corpora and accelerated data-tokenization workflows by 35%.',
+      'Tuned custom vector storage with semantic embeddings for high-precision retrieval.',
+      'Integrated MLflow monitoring through Azure-hosted REST webhooks to track live API transaction performance.',
+    ],
+    pipeline: ['Parse docs', 'Tokenize', 'Semantic embed', 'ChromaDB retrieval'],
+    stack: ['Python', 'LangChain', 'Azure', 'MLflow', 'ChromaDB', 'REST APIs', 'JSON', 'ASP.NET'],
+    metric: { value: '35%', label: 'faster tokenization' },
   },
   {
     icon: Layers,
-    tag: 'Machine Learning',
-    title: 'Hybrid Recommendation System',
+    tag: 'Arab Open University · June 2024',
+    title: 'AI-Driven Application Recommendation Engine',
     description:
-      'Algorithmic data processing pipeline combining collaborative filtering and deep learning for highly relevant, personalized recommendations.',
-    pipeline: ['User signals', 'Collab. filter', 'Deep model', 'Rank'],
-    stack: ['PyTorch', 'TensorFlow', 'MLflow', 'Pandas'],
-    metric: { value: 'Hybrid', label: 'CF + deep learning' },
+      'A personalized application recommender combining collaborative signals with deep learning.',
+    highlights: [
+      'Combined collaborative filtering and deep matrix factorization, improving prediction accuracy by 25%.',
+      'Expanded preprocessing to clean behavioral tracking data and mitigate high matrix-sparsity constraints.',
+    ],
+    pipeline: ['Behavior data', 'Preprocess', 'Deep factorization', 'Recommend'],
+    stack: ['Python', 'TensorFlow', 'Keras', 'NumPy', 'Pandas', 'Scikit-Learn', 'Matrix Factorization', 'Xamarin', 'C#'],
+    metric: { value: '25%', label: 'higher prediction accuracy' },
   },
   {
     icon: Activity,
