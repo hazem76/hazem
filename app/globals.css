@@ -134,3 +134,135 @@
 .caret {
   animation: caret-blink 1s step-end infinite;
 }
+
+.particle-stage {
+  --reveal-progress: 0;
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: 100svh;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 44%, #1b1719 0%, #0b0a0b 49%, #070708 100%);
+  color: #f4f1ef;
+}
+
+.particle-canvas, .stage-grain, .stage-dust, .stage-word, .portrait-reveal {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.particle-canvas { z-index: 2; display: block; }
+.particle-fallback { display: none; pointer-events: none; }
+.stage-word {
+  z-index: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 2vw;
+  color: #777477;
+  font-family: Impact, "Arial Narrow", sans-serif;
+  font-size: clamp(5rem, 17.5vw, 20rem);
+  font-weight: 900;
+  letter-spacing: -.075em;
+  line-height: .8;
+  white-space: nowrap;
+  background: linear-gradient(180deg, #a4a0a0 22%, #605c5d 52%, #151415 92%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transform: scaleX(.94);
+  transition: filter 1s ease;
+}
+.is-revealed .stage-word { filter: brightness(.48); }
+.stage-grain {
+  z-index: 5;
+  pointer-events: none;
+  opacity: .105;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.84' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+  mix-blend-mode: soft-light;
+}
+.stage-dust {
+  z-index: 1;
+  pointer-events: none;
+  opacity: .25;
+  background-image: radial-gradient(circle, #d7c8c2 0 1px, transparent 1.6px), radial-gradient(circle, #b5a7a2 0 1px, transparent 1.7px);
+  background-size: 143px 173px, 211px 193px;
+  background-position: 10px 12px, 88px 62px;
+  animation: dust-drift 32s linear infinite;
+}
+@keyframes dust-drift { to { background-position: 90px -170px, -130px -130px; } }
+.loader {
+  position: absolute;
+  z-index: 8;
+  top: 50%;
+  left: 50%;
+  width: 74px;
+  height: 74px;
+  display: grid;
+  place-items: center;
+  transform: translate(-50%, -50%);
+  color: #c10d22;
+  font: 500 11px var(--font-mono);
+}
+.loader i {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgb(180 20 41 / .16);
+  border-top-color: #aa1427;
+  border-right-color: #aa1427;
+  border-radius: 50%;
+  transform: rotate(var(--progress));
+}
+.reveal-button {
+  position: absolute;
+  z-index: 9;
+  bottom: clamp(24px, 5vh, 52px);
+  left: 50%;
+  min-width: 130px;
+  padding: 12px 22px;
+  transform: translateX(-50%);
+  border: 1px solid rgb(192 24 45 / .62);
+  border-radius: 999px;
+  color: #e4dadd;
+  background: rgb(21 12 15 / .7);
+  box-shadow: 0 0 28px rgb(155 13 32 / .13);
+  font: 500 11px var(--font-mono);
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  backdrop-filter: blur(12px);
+  transition: color .25s, border-color .25s, background .25s, opacity .25s;
+  cursor: pointer;
+}
+.reveal-button:hover:not(:disabled) { color: white; border-color: #ed2944; background: rgb(109 12 27 / .64); }
+.reveal-button:disabled { opacity: .35; cursor: progress; }
+.portrait-reveal {
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background-image: linear-gradient(180deg, rgb(135 14 31 / .16), rgb(8 9 11 / .4) 92%), url('https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-11-22%20at%209.15.27%20AM-proGLtDuD5s0fl8VXWyWDztFoO3jRa.jpeg');
+  background-size: cover, auto 112%;
+  background-position: center, center 46%;
+  background-repeat: no-repeat;
+  -webkit-mask-image: radial-gradient(circle, #000 0 105%, transparent 110%);
+  mask-image: radial-gradient(circle, #000 0 105%, transparent 110%);
+  -webkit-mask-size: 2px 2px;
+  mask-size: 2px 2px;
+  mask-repeat: repeat;
+  opacity: 0;
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 3.6s cubic-bezier(.2,.7,.1,1), opacity .45s ease, -webkit-mask-size 3.6s cubic-bezier(.2,.7,.1,1), mask-size 3.6s cubic-bezier(.2,.7,.1,1);
+}
+.portrait-art { display: none; }
+.is-revealed .portrait-reveal { opacity: 1; clip-path: inset(0); -webkit-mask-size: 48px 48px; mask-size: 48px 48px; }
+.is-revealed .particle-canvas { opacity: .07; transition: opacity 1.3s ease; }
+.is-revealed .stage-dust { opacity: .08; }
+.particle-stage:has(.is-revealed) { background: #090809; }
+@media (max-width: 600px) {
+  .stage-word { font-size: 17vw; transform: scaleX(.88); }
+  .portrait-reveal { background-size: cover, auto 88%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stage-dust { animation: none; }
+  .portrait-reveal { transition-duration: .3s; }
+}

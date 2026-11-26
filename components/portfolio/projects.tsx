@@ -1,6 +1,6 @@
 'use client'
 
-import { BotMessageSquare, Layers, Workflow } from 'lucide-react'
+import { Activity, BotMessageSquare, Layers, Workflow } from 'lucide-react'
 import { SectionHeading } from './section-heading'
 import { ProjectCard, type Project } from './project-card'
 
@@ -24,6 +24,16 @@ const projects: Project[] = [
     pipeline: ['User signals', 'Collab. filter', 'Deep model', 'Rank'],
     stack: ['PyTorch', 'TensorFlow', 'MLflow', 'Pandas'],
     metric: { value: 'Hybrid', label: 'CF + deep learning' },
+  },
+  {
+    icon: Activity,
+    tag: 'NTI Graduation Project · Oct 2026',
+    title: 'Microservice Telemetry Pipeline & GNN-Driven RCA',
+    description:
+      'Built an OpenTelemetry monitoring pipeline for FastAPI, Express, and Gin services, routing traces, metrics, and logs through the Collector to Prometheus, Jaeger, and Loki, with custom Grafana dashboards. Deployed with Docker Compose and Kubernetes, alongside a GNN module for dependency mapping, root-cause analysis, and latency-bottleneck detection.',
+    pipeline: ['FastAPI · Express · Gin', 'OTel Collector', 'Prometheus · Jaeger · Loki', 'Grafana · GNN RCA'],
+    stack: ['GNNs', 'OpenTelemetry', 'Prometheus', 'Jaeger', 'Loki', 'Grafana', 'Docker', 'Kubernetes', 'Python', 'Node.js', 'Go'],
+    metric: { value: 'GNN RCA', label: 'automated root-cause analysis' },
   },
   {
     icon: Workflow,

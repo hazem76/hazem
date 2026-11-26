@@ -1,16 +1,16 @@
-import { BrainCircuit, CloudCog, PenTool, Workflow } from 'lucide-react'
+import { BrainCircuit, CloudCog, Code2, Workflow } from 'lucide-react'
 import { SectionHeading } from './section-heading'
 
 const pillars = [
   {
     icon: BrainCircuit,
     title: 'AI Pipelines',
-    body: 'RAG architectures, vector databases, and MLflow-tracked model lifecycles built for production.',
+    body: 'RAG architectures, graph neural networks (GNNs), vector databases, and MLflow-tracked model lifecycles built for production.'
   },
   {
     icon: CloudCog,
     title: 'Cloud & Infrastructure',
-    body: 'Azure, Docker, and Kubernetes deployments with observability baked in from day one.',
+    body: 'Azure and AWS cloud environments, IBM Watson, Docker, and Kubernetes deployments with observability baked in from day one.',
   },
   {
     icon: Workflow,
@@ -18,9 +18,9 @@ const pillars = [
     body: 'n8n and Bonita BPM workflows that turn manual operations into reliable, event-driven systems.',
   },
   {
-    icon: PenTool,
-    title: 'Human-Centered UX',
-    body: 'Postgraduate UI/UX training ensures every system is usable, accessible, and intuitive.',
+    icon: Code2,
+    title: 'Software Development',
+    body: 'Full-stack applications and websites built with a focus on usability, accessibility, and intuitive design.'
   },
 ]
 
@@ -49,8 +49,8 @@ export function About() {
             <p className="text-pretty">
               {'My enterprise experience spans telecom and services giants, where I built '}
               <span className="text-cyan">RAG pipelines</span>
-              {', semantic search over vector databases, and MLflow-driven MLOps — deployed on '}
-              <span className="text-cyan">Azure, Docker and Kubernetes</span>
+              {', semantic search over vector databases, and MLflow-driven MLOps — with experience across '}
+              <span className="text-cyan">Azure, AWS, IBM Watson, Docker and Kubernetes</span>
               {' infrastructure — and connected everything with '}
               <span className="text-cyan">n8n and Bonita BPM</span>
               {' automation.'}

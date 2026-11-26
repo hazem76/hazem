@@ -11,9 +11,9 @@ const spaceGrotesk = Space_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: 'Hazem Gamal Tharwat — AI & Automation Engineer · UI/UX Designer',
+  title: 'Hazem Gamal Tharwat — Developer',
   description:
-    'Portfolio of Hazem Gamal Tharwat: AI & Automation Engineer and UI/UX Designer building RAG pipelines, cloud infrastructure, and human-centered automation.',
+    'An interactive particle portrait and developer portfolio for Hazem Gamal Tharwat.',
   generator: 'v0.app',
   keywords: [
     'Hazem Gamal',
