@@ -2,7 +2,22 @@
 
 import { useRef, type MouseEvent } from 'react'
 import { ArrowUpRight, ChevronRight, type LucideIcon } from 'lucide-react'
+import { Button } from '@/components/ui/button'
+import { GithubIcon } from './brand-icons'
 import { siteConfig } from '@/lib/site'
+import { ProjectDetailsDialog } from './project-details-dialog'
+
+export type ProjectDetails = {
+  context: string
+  architecture: {
+    title: string
+    technology: string
+    summary: string
+    details: string[]
+  }[]
+  pipelineStages?: string[]
+  security?: string[]
+}
 
 export type Project = {
   icon: LucideIcon
@@ -12,7 +27,9 @@ export type Project = {
   highlights?: string[]
   pipeline: string[]
   stack: string[]
-  metric: { value: string; label: string }
+  metric?: { value: string; label: string }
+  details?: ProjectDetails
+  repositoryUrl?: string
 }
 
 export function ProjectCard({ project, index }: { project: Project; index: number }) {
@@ -86,21 +103,52 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
         ))}
       </ul>
 
-      <div className="relative mt-auto flex items-end justify-between pt-8">
-        <div>
-          <p className="font-display text-xl font-bold text-gradient">{project.metric.value}</p>
-          <p className="text-xs text-muted-foreground">{project.metric.label}</p>
+      {project.details ? (
+        <div className="relative mt-auto flex flex-col gap-3 pt-8">
+          <div className="flex flex-wrap gap-2">
+            <ProjectDetailsDialog project={project} />
+            {project.repositoryUrl ? (
+              <Button
+                variant="outline"
+                size="sm"
+                render={<a href={project.repositoryUrl} target="_blank" rel="noopener noreferrer" />}
+              >
+                <GithubIcon data-icon="inline-start" aria-hidden="true" />
+                GitHub Repository
+                <ArrowUpRight data-icon="inline-end" aria-hidden="true" />
+              </Button>
+            ) : (
+              <Button variant="outline" size="sm" disabled>
+                <GithubIcon data-icon="inline-start" aria-hidden="true" />
+                GitHub Repository
+              </Button>
+            )}
+          </div>
+          {!project.repositoryUrl ? (
+            <p className="text-xs text-muted-foreground">
+              Repository URL was not included in the supplied README.
+            </p>
+          ) : null}
         </div>
-        <a
-          href={siteConfig.github}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex size-11 items-center justify-center rounded-full border border-white/10 text-foreground transition-all group-hover:border-cyan/50 group-hover:bg-cyan group-hover:text-primary-foreground"
-          aria-label={`View ${project.title} on GitHub`}
-        >
-          <ArrowUpRight className="size-5" aria-hidden="true" />
-        </a>
-      </div>
+      ) : (
+        <div className="relative mt-auto flex items-end justify-between pt-8">
+          {project.metric ? (
+            <div>
+              <p className="font-display text-xl font-bold text-gradient">{project.metric.value}</p>
+              <p className="text-xs text-muted-foreground">{project.metric.label}</p>
+            </div>
+          ) : null}
+          <a
+            href={siteConfig.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex size-11 items-center justify-center rounded-full border border-white/10 text-foreground transition-all group-hover:border-cyan/50 group-hover:bg-cyan group-hover:text-primary-foreground"
+            aria-label={`View ${project.title} on GitHub`}
+          >
+            <ArrowUpRight className="size-5" aria-hidden="true" />
+          </a>
+        </div>
+      )}
     </article>
   )
 }

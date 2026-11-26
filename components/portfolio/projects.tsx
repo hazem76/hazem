@@ -1,10 +1,93 @@
 'use client'
 
-import { Activity, BotMessageSquare, Layers, Workflow } from 'lucide-react'
+import { Activity, BotMessageSquare, CloudCog, Layers, Workflow } from 'lucide-react'
 import { SectionHeading } from './section-heading'
 import { ProjectCard, type Project } from './project-card'
 
 const projects: Project[] = [
+  {
+    icon: CloudCog,
+    tag: 'DevOps Engineering Internship Project · iVolve',
+    title: 'CloudDevOpsProject — Enterprise CI/CD Pipeline',
+    description:
+      'Enterprise CI/CD and GitOps pipeline provisioning and deploying the iVolve microservices application on AWS using Terraform, Ansible, Kubernetes (EKS), Jenkins, and Argo CD.',
+    pipeline: ['Terraform', 'Ansible', 'Jenkins CI/CD', 'EKS · Argo CD'],
+    stack: [
+      'AWS',
+      'Terraform',
+      'Ansible',
+      'Docker',
+      'Kubernetes',
+      'Amazon EKS',
+      'Amazon ECR',
+      'Jenkins',
+      'Argo CD',
+      'Trivy',
+      'MySQL',
+      'Node.js',
+    ],
+    details: {
+      context: 'DevOps Engineering Internship Project (iVolve)',
+      architecture: [
+        {
+          title: 'Infrastructure as Code',
+          technology: 'Terraform · AWS',
+          summary: 'Provision the AWS foundation and reusable infrastructure for CI/CD and Kubernetes workloads.',
+          details: [
+            'Multi-AZ VPC with public and private subnets, an Internet Gateway, NAT Gateways, and network ACLs.',
+            'Jenkins EC2 instance and an EKS cluster with worker nodes in private subnets.',
+            'Private ECR registry with image scanning and lifecycle policies.',
+            'S3 remote state backend with DynamoDB state locking.',
+          ],
+        },
+        {
+          title: 'Configuration Management',
+          technology: 'Ansible',
+          summary: 'Discover and configure the Jenkins host through reusable roles and dynamic EC2 inventory.',
+          details: [
+            'Dynamic inventory at ansible/inventory/aws_ec2.yml filters instances with server:ivolve.',
+            'The common role provides baseline system configuration.',
+            'The jenkins_node role installs Java 17, Jenkins LTS, Docker, and Trivy.',
+          ],
+        },
+        {
+          title: 'Continuous Integration & Delivery',
+          technology: 'Jenkins · Groovy',
+          summary: 'A declarative Jenkinsfile coordinates application delivery through shared library steps.',
+          details: [
+            'jenkins/Jenkinsfile uses buildImage, scanImage, pushImage, deleteLocalImage, and updateManifestsAndPush.',
+            'The pipeline builds and tests the application, scans the image with Trivy, publishes it to ECR, updates GitOps manifests, and deploys to Kubernetes.',
+          ],
+        },
+        {
+          title: 'Kubernetes & GitOps',
+          technology: 'Amazon EKS · Argo CD',
+          summary: 'Kubernetes manifests define the application platform while Argo CD reconciles deployed state.',
+          details: [
+            'The ivolve namespace contains ConfigMaps and Secrets, plus the encrypted gp3 StorageClass ivolve-fast-storage.',
+            'MySQL 8.0 runs as a StatefulSet with a headless Service; microservices use a deployment template.',
+            'An ALB Ingress handles TLS termination, and Argo CD watches kubernetes/ with automated sync, prune, and self-heal.',
+          ],
+        },
+      ],
+      pipelineStages: [
+        'Checkout',
+        'Build App',
+        'Build Docker Image',
+        'Scan Docker Image',
+        'Push Image to ECR',
+        'Delete Local Image',
+        'Update Manifests and Push',
+        'Deploy to Kubernetes',
+      ],
+      security: [
+        'ECR scans images on push for vulnerabilities.',
+        'Network ACLs restrict inbound traffic to HTTP, HTTPS, and SSH.',
+        'EKS worker nodes are placed in private subnets.',
+        'TLS termination uses ACM certificates; IRSA is recommended for production secrets and IAM.',
+      ],
+    },
+  },
   {
     icon: BotMessageSquare,
     tag: 'AMIT Learning · May 2026',
@@ -66,7 +149,7 @@ export function Projects() {
           index="02"
           eyebrow="Featured Work"
           title="Systems that think, scale, and ship."
-          description="A selection of AI and automation projects spanning retrieval, recommendation, and orchestration."
+          description="A selection of AI, observability, automation, and cloud delivery projects."
         />
 
         <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
