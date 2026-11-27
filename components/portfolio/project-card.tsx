@@ -71,7 +71,7 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
         {project.title}
       </h3>
       <p className="relative mt-3 leading-relaxed text-muted-foreground text-pretty">{project.description}</p>
-      {project.repositoryUrl ? (
+      {project.repositoryUrl && !project.details ? (
         <a
           href={project.repositoryUrl}
           target="_blank"

@@ -10,7 +10,8 @@ const projects: Project[] = [
     tag: 'DevOps Engineering Internship Project · iVolve',
     title: 'CloudDevOpsProject — Enterprise CI/CD Pipeline',
     description:
-      'Enterprise CI/CD and GitOps pipeline provisioning and deploying the iVolve microservices application on AWS using Terraform, Ansible, Kubernetes (EKS), Jenkins, and Argo CD.',
+      'Provisions and deploys the iVolve microservices application on AWS through an end-to-end pipeline: Terraform builds the VPC, EKS, and ECR infrastructure; Ansible configures Jenkins; Jenkins builds, tests, scans with Trivy, and publishes Docker images; and Argo CD syncs Kubernetes manifests with automated healing.',
+    repositoryUrl: 'https://github.com/hazem76/CloudDevOpsProject',
     pipeline: ['Terraform', 'Ansible', 'Jenkins CI/CD', 'EKS · Argo CD'],
     stack: [
       'AWS',
