@@ -93,7 +93,8 @@ const projects: Project[] = [
     tag: 'AMIT Learning · May 2026',
     title: 'Customer Support RAG-Powered Intelligent Chatbot',
     description:
-      'An end-to-end Python RAG assistant that grounds support responses in a curated documentation corpus.',
+      'A FastAPI support assistant that ingests PDF and text documents, chunks and embeds their content, then retrieves relevant context from Chroma or FAISS before an LLM generates grounded answers.',
+    repositoryUrl: 'https://github.com/hazem76/RAG-AMIT-GRADUATION-PROJECT',
     highlights: [
       'Parsed documentation corpora and accelerated data-tokenization workflows by 35%.',
       'Tuned custom vector storage with semantic embeddings for high-precision retrieval.',
@@ -108,7 +109,8 @@ const projects: Project[] = [
     tag: 'Arab Open University · June 2024',
     title: 'AI-Driven Application Recommendation Engine',
     description:
-      'A personalized application recommender combining collaborative signals with deep learning.',
+      'An Android application recommender that uses collaborative filtering and deep matrix factorization to personalize recommendations from behavioral data, with preprocessing to address sparse user–item signals.',
+    repositoryUrl: 'https://github.com/hazem76/MECHZO-AOU-GRADUATION-PROJECT',
     highlights: [
       'Combined collaborative filtering and deep matrix factorization, improving prediction accuracy by 25%.',
       'Expanded preprocessing to clean behavioral tracking data and mitigate high matrix-sparsity constraints.',
@@ -122,7 +124,8 @@ const projects: Project[] = [
     tag: 'NTI Graduation Project · Oct 2026',
     title: 'Microservice Telemetry Pipeline & GNN-Driven RCA',
     description:
-      'Built an OpenTelemetry monitoring pipeline for FastAPI, Express, and Gin services, routing traces, metrics, and logs through the Collector to Prometheus, Jaeger, and Loki, with custom Grafana dashboards. Deployed with Docker Compose and Kubernetes, alongside a GNN module for dependency mapping, root-cause analysis, and latency-bottleneck detection.',
+      'An end-to-end observability stack for Python, Node.js, and Go microservices. OpenTelemetry instrumentation sends traces, metrics, and logs through a Collector to Prometheus, Jaeger, and Loki for Grafana dashboards; Docker Compose and Kubernetes support deployment, while a GNN maps dependencies for root-cause analysis and latency-bottleneck detection.',
+    repositoryUrl: 'https://github.com/hazem76/NTI-GRADUATION-PROJECT',
     pipeline: ['FastAPI · Express · Gin', 'OTel Collector', 'Prometheus · Jaeger · Loki', 'Grafana · GNN RCA'],
     stack: ['GNNs', 'OpenTelemetry', 'Prometheus', 'Jaeger', 'Loki', 'Grafana', 'Docker', 'Kubernetes', 'Python', 'Node.js', 'Go'],
     metric: { value: 'GNN RCA', label: 'automated root-cause analysis' },

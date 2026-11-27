@@ -71,6 +71,18 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
         {project.title}
       </h3>
       <p className="relative mt-3 leading-relaxed text-muted-foreground text-pretty">{project.description}</p>
+      {project.repositoryUrl ? (
+        <a
+          href={project.repositoryUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="relative mt-4 inline-flex w-fit items-center gap-2 rounded-sm text-sm font-medium text-cyan transition-colors hover:text-indigo focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        >
+          <GithubIcon className="size-4" />
+          <span>View repository</span>
+          <ArrowUpRight className="size-3.5" aria-hidden="true" />
+        </a>
+      ) : null}
       {project.highlights?.length ? (
         <ul className="relative mt-4 flex list-disc flex-col gap-2 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-cyan">
           {project.highlights.map((highlight) => (
@@ -138,15 +150,17 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
               <p className="text-xs text-muted-foreground">{project.metric.label}</p>
             </div>
           ) : null}
-          <a
-            href={siteConfig.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex size-11 items-center justify-center rounded-full border border-white/10 text-foreground transition-all group-hover:border-cyan/50 group-hover:bg-cyan group-hover:text-primary-foreground"
-            aria-label={`View ${project.title} on GitHub`}
-          >
-            <ArrowUpRight className="size-5" aria-hidden="true" />
-          </a>
+          {!project.repositoryUrl ? (
+            <a
+              href={siteConfig.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex size-11 items-center justify-center rounded-full border border-white/10 text-foreground transition-all group-hover:border-cyan/50 group-hover:bg-cyan group-hover:text-primary-foreground"
+              aria-label={`View ${project.title} on GitHub`}
+            >
+              <ArrowUpRight className="size-5" aria-hidden="true" />
+            </a>
+          ) : null}
         </div>
       )}
     </article>
