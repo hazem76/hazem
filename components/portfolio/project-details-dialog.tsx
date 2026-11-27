@@ -35,7 +35,7 @@ export function ProjectDetailsDialog({ project }: { project: Project }) {
                   {project.title}
                 </Dialog.Title>
                 <Dialog.Description className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground md:text-base">
-                  {project.description}
+                  {project.details.architectureSummary}
                 </Dialog.Description>
                 <p className="mt-4 text-sm font-medium text-foreground">{project.details.context}</p>
               </div>
@@ -48,30 +48,11 @@ export function ProjectDetailsDialog({ project }: { project: Project }) {
             </header>
 
             <div className="overflow-y-auto px-6 py-6 md:px-8 md:py-8">
-              <section aria-labelledby="project-stack-title">
-                <h3 id="project-stack-title" className="font-mono text-xs uppercase tracking-[0.18em] text-muted-foreground">
-                  Technology stack
-                </h3>
-                <ul className="mt-3 flex flex-wrap gap-2" aria-label="Technology stack">
-                  {project.stack.map((technology) => (
-                    <li
-                      key={technology}
-                      className="rounded-full border border-border bg-card px-3 py-1.5 text-xs text-muted-foreground"
-                    >
-                      {technology}
-                    </li>
-                  ))}
-                </ul>
-              </section>
-
-              <section className="mt-8" aria-labelledby="architecture-title">
+              <section aria-labelledby="architecture-title">
                 <div className="mb-4">
                   <h3 id="architecture-title" className="font-display text-xl font-semibold tracking-tight">
                     Architecture &amp; workflow
                   </h3>
-                  <p className="mt-1 text-sm text-muted-foreground">
-                    Infrastructure, automation, and deployment flow for the iVolve microservices application.
-                  </p>
                 </div>
                 <div className="grid gap-4 md:grid-cols-2">
                   {project.details.architecture.map((area, index) => (
@@ -98,10 +79,26 @@ export function ProjectDetailsDialog({ project }: { project: Project }) {
                 </div>
               </section>
 
+              <section className="mt-8" aria-labelledby="project-stack-title">
+                <h3 id="project-stack-title" className="font-mono text-xs uppercase tracking-[0.18em] text-muted-foreground">
+                  Technology stack
+                </h3>
+                <ul className="mt-3 flex flex-wrap gap-2" aria-label="Technology stack">
+                  {project.stack.map((technology) => (
+                    <li
+                      key={technology}
+                      className="rounded-full border border-border bg-card px-3 py-1.5 text-xs text-muted-foreground"
+                    >
+                      {technology}
+                    </li>
+                  ))}
+                </ul>
+              </section>
+
               {project.details.pipelineStages?.length ? (
                 <section className="mt-8" aria-labelledby="pipeline-stages-title">
                   <h3 id="pipeline-stages-title" className="font-display text-xl font-semibold tracking-tight">
-                    Jenkins CI/CD stages
+                    End-to-end workflow stages
                   </h3>
                   <ol className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                     {project.details.pipelineStages.map((stage, index) => (
@@ -141,15 +138,7 @@ export function ProjectDetailsDialog({ project }: { project: Project }) {
                   <ArrowUpRight data-icon="inline-end" aria-hidden="true" />
                 </Button>
               ) : (
-                <div className="flex flex-wrap items-center gap-3">
-                  <Button variant="outline" disabled>
-                    <GithubIcon data-icon="inline-start" aria-hidden="true" />
-                    GitHub Repository
-                  </Button>
-                  <p className="text-xs text-muted-foreground">
-                    Repository URL was not included in the supplied README.
-                  </p>
-                </div>
+                <p className="text-xs text-muted-foreground">Source repository not linked.</p>
               )}
             </footer>
           </Dialog.Popup>

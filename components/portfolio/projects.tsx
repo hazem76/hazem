@@ -29,6 +29,8 @@ const projects: Project[] = [
     ],
     details: {
       context: 'DevOps Engineering Internship Project (iVolve)',
+      architectureSummary:
+        'Terraform provisions the AWS foundation, Ansible configures the Jenkins host, and Jenkins builds and scans container images before Argo CD reconciles Kubernetes deployments on EKS.',
       architecture: [
         {
           title: 'Infrastructure as Code',
@@ -104,6 +106,54 @@ const projects: Project[] = [
     pipeline: ['Parse docs', 'Tokenize', 'Semantic embed', 'ChromaDB retrieval'],
     stack: ['Python', 'LangChain', 'Azure', 'MLflow', 'ChromaDB', 'REST APIs', 'JSON', 'ASP.NET'],
     metric: { value: '35%', label: 'faster tokenization' },
+    details: {
+      context: 'AMIT Learning graduation project · Retrieval-augmented support assistant',
+      architectureSummary:
+        'Documents are ingested and indexed for semantic search; retrieved passages ground model responses, while FastAPI exposes the knowledge-base and chat workflows to the frontend.',
+      architecture: [
+        {
+          title: 'Document ingestion',
+          technology: 'PDF · Text · FastAPI',
+          summary: 'Bring support material into a searchable knowledge base through the backend API.',
+          details: [
+            'Accept PDF and text documents as source material.',
+            'Parse documents into usable text and split them into smaller retrieval chunks.',
+            'Expose upload and document-management workflows through the knowledge-base API.',
+          ],
+        },
+        {
+          title: 'Semantic indexing',
+          technology: 'Embeddings · Chroma · FAISS',
+          summary: 'Turn document chunks into vectors so searches can match meaning, not only exact keywords.',
+          details: [
+            'Generate semantic embeddings for document chunks.',
+            'Store and retrieve vectors with Chroma for local use or FAISS for scalable indexing.',
+            'Keep document metadata alongside the index to connect matches to their source.',
+          ],
+        },
+        {
+          title: 'Grounded answer generation',
+          technology: 'LangChain · LlamaIndex · LLMs',
+          summary: 'Retrieve relevant evidence for each question, then provide it as context to the language model.',
+          details: [
+            'Embed the incoming question and search for related document chunks.',
+            'Assemble the retrieved passages into context for the response.',
+            'Use a configured Gemini or OpenAI model to generate an answer grounded in the source material.',
+          ],
+        },
+        {
+          title: 'API & monitoring',
+          technology: 'FastAPI · Pydantic · MLflow',
+          summary: 'Connect the retrieval workflow to the product interface and monitor service activity.',
+          details: [
+            'FastAPI routes handle chat, authentication, knowledge-base, and support-ticket operations.',
+            'Pydantic validates API data and response shapes.',
+            'Optional MLflow and Azure-hosted REST webhooks provide transaction monitoring.',
+          ],
+        },
+      ],
+      pipelineStages: ['Upload documents', 'Parse and chunk', 'Embed and index', 'Retrieve context', 'Generate grounded answer'],
+    },
   },
   {
     icon: Layers,
@@ -119,6 +169,54 @@ const projects: Project[] = [
     pipeline: ['Behavior data', 'Preprocess', 'Deep factorization', 'Recommend'],
     stack: ['Python', 'TensorFlow', 'Keras', 'NumPy', 'Pandas', 'Scikit-Learn', 'Matrix Factorization', 'Xamarin', 'C#'],
     metric: { value: '25%', label: 'higher prediction accuracy' },
+    details: {
+      context: 'Arab Open University graduation project · Personalized application recommendations',
+      architectureSummary:
+        'Behavioral interactions are cleaned and prepared as user–item signals, then collaborative filtering and a deep matrix-factorization model score candidate apps for the mobile experience.',
+      architecture: [
+        {
+          title: 'Behavior data preparation',
+          technology: 'Python · Pandas · NumPy',
+          summary: 'Transform raw interaction history into a consistent user–item dataset for model training.',
+          details: [
+            'Normalize and clean behavioral tracking records before modeling.',
+            'Represent users and applications as a sparse interaction matrix.',
+            'Prepare training and evaluation inputs with Scikit-Learn utilities.',
+          ],
+        },
+        {
+          title: 'Collaborative signals',
+          technology: 'Collaborative filtering',
+          summary: 'Use patterns across users and applications to surface candidates with related interaction behavior.',
+          details: [
+            'Find recommendation signals from shared user–item activity.',
+            'Combine those signals with the learned model rather than relying on a single popularity ranking.',
+            'Use preprocessing to reduce the impact of missing interactions in the sparse matrix.',
+          ],
+        },
+        {
+          title: 'Deep matrix factorization',
+          technology: 'TensorFlow · Keras',
+          summary: 'Learn compact user and application representations to estimate preference scores.',
+          details: [
+            'Train a deep factorization model over the prepared interaction matrix.',
+            'Capture latent user–application relationships with learned representations.',
+            'Use the prediction scores to order candidate recommendations.',
+          ],
+        },
+        {
+          title: 'Ranked app experience',
+          technology: 'Recommendation output · Mobile app',
+          summary: 'Deliver a personalized, ordered list of application suggestions to the client experience.',
+          details: [
+            'Combine collaborative-filtering signals with model scores.',
+            'Rank candidate applications for each user from the available behavioral data.',
+            'Present personalized recommendations through the application interface.',
+          ],
+        },
+      ],
+      pipelineStages: ['Collect interactions', 'Clean and encode', 'Train recommender', 'Score candidates', 'Return ranked apps'],
+    },
   },
   {
     icon: Activity,
@@ -130,6 +228,54 @@ const projects: Project[] = [
     pipeline: ['FastAPI · Express · Gin', 'OTel Collector', 'Prometheus · Jaeger · Loki', 'Grafana · GNN RCA'],
     stack: ['GNNs', 'OpenTelemetry', 'Prometheus', 'Jaeger', 'Loki', 'Grafana', 'Docker', 'Kubernetes', 'Python', 'Node.js', 'Go'],
     metric: { value: 'GNN RCA', label: 'automated root-cause analysis' },
+    details: {
+      context: 'National Telecommunication Institute graduation project · Microservice observability and RCA',
+      architectureSummary:
+        'Instrumented Python, Node.js, and Go services export telemetry through OpenTelemetry Collector to dedicated metrics, trace, and log backends; a GNN analyzes service dependencies to support root-cause investigation.',
+      architecture: [
+        {
+          title: 'Instrumented microservices',
+          technology: 'FastAPI · Express · Gin',
+          summary: 'Generate consistent observability signals from services built in three different runtimes.',
+          details: [
+            'Instrument Python/FastAPI, Node.js/Express, and Go/Gin services with OpenTelemetry.',
+            'Emit traces, metrics, and logs from application activity.',
+            'Use OTLP as the common transport into the collection layer.',
+          ],
+        },
+        {
+          title: 'Telemetry collection',
+          technology: 'OpenTelemetry Collector · OTLP',
+          summary: 'Receive and route service telemetry to the appropriate observability backends.',
+          details: [
+            'Accept OTLP over gRPC on port 4317 and HTTP on port 4318.',
+            'Centralize telemetry routing in the Collector configuration.',
+            'Keep service instrumentation separate from storage and visualization tools.',
+          ],
+        },
+        {
+          title: 'Storage & observability',
+          technology: 'Prometheus · Jaeger · Loki · Grafana',
+          summary: 'Store each signal in its specialized backend and present the system through dashboards.',
+          details: [
+            'Prometheus stores and queries time-series metrics.',
+            'Jaeger supports trace inspection; Loki collects and queries logs.',
+            'Grafana dashboards bring the service signals together for investigation.',
+          ],
+        },
+        {
+          title: 'Dependency graph & RCA',
+          technology: 'Graph Neural Networks',
+          summary: 'Use service relationships and telemetry patterns to assist root-cause and latency analysis.',
+          details: [
+            'Represent service dependencies as a graph for cross-service reasoning.',
+            'Apply the GNN module to support root-cause analysis across related services.',
+            'Use detected dependency and latency bottlenecks to guide investigation.',
+          ],
+        },
+      ],
+      pipelineStages: ['Instrument services', 'Export OTLP signals', 'Collect and route', 'Store and visualize', 'Analyze dependencies with GNN'],
+    },
   },
   {
     icon: Workflow,
@@ -140,6 +286,54 @@ const projects: Project[] = [
     pipeline: ['Webhook', 'Queue', 'n8n flow', 'REST APIs'],
     stack: ['n8n', 'REST APIs', 'Webhooks', 'Docker', 'Bonita BPM'],
     metric: { value: 'Async', label: 'event-driven' },
+    details: {
+      context: 'Event-driven enterprise automation across APIs and business workflows',
+      architectureSummary:
+        'Webhook events or API requests enter an asynchronous workflow, n8n coordinates the steps and calls connected REST APIs, and BPM tooling supports longer-running business processes.',
+      architecture: [
+        {
+          title: 'Event intake',
+          technology: 'Webhooks · REST APIs',
+          summary: 'Start workflows from external events or requests instead of manual hand-offs.',
+          details: [
+            'Receive webhook notifications from connected systems.',
+            'Accept API-triggered work and pass the required event data into the workflow.',
+            'Use each incoming event as the input for downstream automation.',
+          ],
+        },
+        {
+          title: 'Asynchronous orchestration',
+          technology: 'n8n · Queue',
+          summary: 'Coordinate multi-step automation without coupling every system to a synchronous request.',
+          details: [
+            'Route events into the appropriate n8n workflow.',
+            'Sequence actions and data transformations between workflow steps.',
+            'Use queue-based processing to handle asynchronous work.',
+          ],
+        },
+        {
+          title: 'Cross-system API actions',
+          technology: 'REST APIs · Webhooks',
+          summary: 'Exchange data and invoke actions across the systems involved in a business process.',
+          details: [
+            'Call REST endpoints to read or update connected services.',
+            'Transform workflow data to match each integration boundary.',
+            'Send follow-up events to continue downstream processes.',
+          ],
+        },
+        {
+          title: 'Business process coordination',
+          technology: 'Bonita BPM · Docker',
+          summary: 'Support process-oriented workflows and package automation components for deployment.',
+          details: [
+            'Use BPM workflows where business steps need explicit process coordination.',
+            'Connect process hand-offs with API and webhook automation.',
+            'Run workflow components in a containerized environment when required.',
+          ],
+        },
+      ],
+      pipelineStages: ['Receive event', 'Queue work', 'Orchestrate in n8n', 'Call REST APIs', 'Complete process hand-off'],
+    },
   },
 ]
 

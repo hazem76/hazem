@@ -9,6 +9,7 @@ import { ProjectDetailsDialog } from './project-details-dialog'
 
 export type ProjectDetails = {
   context: string
+  architectureSummary: string
   architecture: {
     title: string
     technology: string
@@ -129,17 +130,10 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
                 GitHub Repository
                 <ArrowUpRight data-icon="inline-end" aria-hidden="true" />
               </Button>
-            ) : (
-              <Button variant="outline" size="sm" disabled>
-                <GithubIcon data-icon="inline-start" aria-hidden="true" />
-                GitHub Repository
-              </Button>
-            )}
+            ) : null}
           </div>
           {!project.repositoryUrl ? (
-            <p className="text-xs text-muted-foreground">
-              Repository URL was not included in the supplied README.
-            </p>
+            <p className="text-xs text-muted-foreground">Source repository not linked.</p>
           ) : null}
         </div>
       ) : (
