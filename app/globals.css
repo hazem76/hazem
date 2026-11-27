@@ -41,16 +41,16 @@
 
 :root {
   color-scheme: dark;
-  --cyan: #00f2fe;
-  --indigo: #4facfe;
+  --cyan: #ff526b;
+  --indigo: #ff8997;
   --background: #0a0a0a;
   --foreground: #f4f6f8;
   --card: rgb(255 255 255 / 0.03);
   --card-foreground: #f4f6f8;
   --popover: #111214;
   --popover-foreground: #f4f6f8;
-  --primary: #00f2fe;
-  --primary-foreground: #04161a;
+  --primary: #ff526b;
+  --primary-foreground: #23080d;
   --secondary: #16181b;
   --secondary-foreground: #f4f6f8;
   --muted: #16181b;
@@ -60,7 +60,7 @@
   --destructive: #ff5c7a;
   --border: rgb(255 255 255 / 0.08);
   --input: rgb(255 255 255 / 0.12);
-  --ring: #00f2fe;
+  --ring: #ff526b;
   --radius: 0.75rem;
 }
 
@@ -108,9 +108,9 @@
 
 @utility glow-cyan {
   box-shadow:
-    0 0 0 1px rgb(0 242 254 / 0.35),
-    0 0 24px -4px rgb(0 242 254 / 0.6),
-    0 0 60px -12px rgb(79 172 254 / 0.5);
+    0 0 0 1px rgb(255 82 107 / 0.35),
+    0 0 24px -4px rgb(255 82 107 / 0.6),
+    0 0 60px -12px rgb(255 137 151 / 0.38);
 }
 
 @utility bg-grid {
@@ -142,7 +142,7 @@
   width: 100%;
   min-height: 100svh;
   overflow: hidden;
-  background: radial-gradient(ellipse at 50% 44%, #1b1719 0%, #0b0a0b 49%, #070708 100%);
+  background: radial-gradient(ellipse at 50% 44%, #1b1113 0%, #0b0809 49%, #070708 100%);
   color: #f4f1ef;
 }
 
@@ -185,7 +185,7 @@
   z-index: 1;
   pointer-events: none;
   opacity: .25;
-  background-image: radial-gradient(circle, #d7c8c2 0 1px, transparent 1.6px), radial-gradient(circle, #b5a7a2 0 1px, transparent 1.7px);
+  background-image: radial-gradient(circle, #a94251 0 1px, transparent 1.6px), radial-gradient(circle, #642b34 0 1px, transparent 1.7px);
   background-size: 143px 173px, 211px 193px;
   background-position: 10px 12px, 88px 62px;
   animation: dust-drift 32s linear infinite;

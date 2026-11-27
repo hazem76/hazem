@@ -55,7 +55,7 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
         className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
         style={{
           background:
-            'radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgb(0 242 254 / 0.12), transparent 60%)',
+            'radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgb(255 82 107 / 0.12), transparent 60%)',
         }}
       />
 
