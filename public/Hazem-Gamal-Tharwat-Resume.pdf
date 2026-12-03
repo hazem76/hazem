@@ -1,57 +1,90 @@
-%PDF-1.4
-1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
-endobj
-2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
-endobj
-3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
-endobj
-4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
-endobj
-5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
-endobj
-6 0 obj
-<< /Length 1620 >>
-stream
-BT
-/F2 20 Tf 1 0 0 1 56 790 Tm (Hazem Gamal Tharwat) Tj
-/F1 12 Tf 1 0 0 1 56 762 Tm (AI & Automation Engineer | UI/UX Designer) Tj
-/F1 10 Tf 1 0 0 1 56 742 Tm () Tj
-/F2 13 Tf 1 0 0 1 56 724 Tm (Summary) Tj
-/F1 10 Tf 1 0 0 1 56 703 Tm (Computer Science graduate with enterprise experience at Orange, Vodafone UK, and AAA.) Tj
-/F1 10 Tf 1 0 0 1 56 685 Tm (Bridges backend AI pipelines, cloud infrastructure, low-code automation and human-centered design.) Tj
-/F1 10 Tf 1 0 0 1 56 667 Tm () Tj
-/F2 13 Tf 1 0 0 1 56 649 Tm (Core Skills) Tj
-/F1 10 Tf 1 0 0 1 56 628 Tm (AI & MLOps: RAG, Vector Databases, Semantic Search, MLflow, Python \(TensorFlow, PyTorch, LangChain\)) Tj
-/F1 10 Tf 1 0 0 1 56 610 Tm (Cloud & Infrastructure: Microsoft Azure, Docker, Kubernetes, OpenTelemetry, DNS/Networking) Tj
-/F1 10 Tf 1 0 0 1 56 592 Tm (Automation & APIs: n8n, Bonita BPM, REST APIs, Webhooks) Tj
-/F1 10 Tf 1 0 0 1 56 574 Tm (Product Design & UI/UX: Figma, Wireframing, Information Architecture, WCAG Accessibility) Tj
-/F1 10 Tf 1 0 0 1 56 556 Tm () Tj
-/F2 13 Tf 1 0 0 1 56 538 Tm (Featured Projects) Tj
-/F1 10 Tf 1 0 0 1 56 517 Tm (Customer Support RAG Chatbot - semantic search + vector embeddings to cut ticket resolution time.) Tj
-/F1 10 Tf 1 0 0 1 56 499 Tm (Hybrid Recommendation System - collaborative filtering combined with deep learning.) Tj
-/F1 10 Tf 1 0 0 1 56 481 Tm (Enterprise Automation Workflows - asynchronous n8n + REST API automation.) Tj
-/F1 10 Tf 1 0 0 1 56 463 Tm () Tj
-/F2 13 Tf 1 0 0 1 56 445 Tm (Education) Tj
-/F1 10 Tf 1 0 0 1 56 424 Tm (B.Sc. Computer Science | Postgraduate studies in UI/UX Design) Tj
-ET
-endstream
-endobj
-xref
-0 7
-0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000251 00000 n 
-0000000321 00000 n 
-0000000396 00000 n 
-trailer
-<< /Size 7 /Root 1 0 R >>
-startxref
-2068
-%%EOF
+
+
+Page 1 of 2 
+ 
+HAZEM GAMAL THARWAT 
+Software Developer - AI, AIOps & Automation Engineer 
+Cairo, Egypt • +201112192770 • hazemgamal762001@gmail.com • linkedin.com/in/hazem-gamaall 
+ 
+ 
+Computer Science graduate engaged in optimizing enterprise infrastructure and scaling operational efficiency for global enterprises, including 
+Orange and Vodafone. Highly skilled at bridging backend AI pipelines, containerized cloud orchestration (Docker, Kubernetes, RHEL), and low-
+code/no-code enterprise automation. Possesses hands-on experience developing production-ready AI solutions, including Python-based RAG 
+customer  support  pipelines  and  predictive  recommendation  engines.  Diligent  in  eliminating  manual  overhead  and  accelerating  workflow 
+velocity by architecting advanced Low-code/No-code automation systems utilizing Bonita BPM for complex B2B enterprise logic and n8n for 
+high-velocity lead generation systems. 
+ 
+IT Support Engineer | American Automobile Association 2024 – Present 
+• Infrastructure Optimization & Availability: Diagnosed complex system and hardware incompatibilities across enterprise endpoints, 
+maintaining 99.9% platform availability while consistently exceeding SLA benchmarks. 
+• Risk-Mitigated Engineering Operations: Executed high-risk emergency infrastructure maintenance and core node restarts using formal 
+Change Management (RFC) zero-downtime protocols. 
+• AI Workflow Optimization: Architected and deployed an internal Python-based AI tracking layer and decision matrix, 
+automating ticket classification and data entry which led to increasing routing velocities across 7,000+ monthly incoming 
+requests. 
+Google Support Specialist | IntouchCX (Google Domains Account) 2023 – 2024 
+• Cloud & Domain Architectures: Orchestrated multi-tenant enterprise configurations and global routing architectures for 
+10,000+ business accounts, driving a 96% first-contact resolution rate. 
+• Backend API Investigations: Enhanced API troubleshooting velocity by 30% by building diagnostic telemetry evaluations 
+for webhook drops, payload latency failures, and identity authentication pipeline flaws. 
+• E2E Ticket Tracking: Implemented specialized escalation automations for systemic network alarms, which led to reducing Mean 
+Time to Repair (MTTR) by 20%. 
+Technical Support Analyst | Vodafone UK 2021 – 2022 
+• Network Analysis: Supervised complex telemetry diagnostics for 25,000+ corporate DSL systems, ranking in the top 5% of resolution 
+performance metrics. 
+• Infrastructure Ingestion Layer: Isolated line attenuation drops, IP assignment conflicts, and WAN/LAN packet anomalies to safeguard SLA 
+guidelines and cut user overlay by 15%. 
+• Incident Triage Frameworks: Administered major service outages using OWS management platforms, maintaining secure and accelerated 
+escalation pathways to L2 engineering teams. 
+ 
+AI, LLMs & MLOps: RAG, Large Language Models, Natural Language Processing, Vector Databases, Semantic Search, Embeddings, MLflow, 
+Deep Learning, CNNs, Object Detection, Image Segmentation, Collaborative Filtering, Matrix Factorization, 
+Anomaly Detection. 
+Automation & Workflows: n8n, Bonita BPM, Webhooks, REST API Integrations, Process Mapping, JSON Payload 
+Transformations, Asynchronous Workflows. 
+AIOps, Cloud & DevOps Infra: Microsoft Azure, AWS, IBM Watson, Open Telemetry, Prometheus, Jaeger, Loki, Grafana, Docker, 
+Kubernetes, Jenkins, Red Hat Enterprise Linux, GitHub Actions, CI/CD Pipelines, DNS Management, Domain 
+Migrations, WAN/LAN, Telemetry, Routing & Switching, Change Management (RFCs), Incident Triage. 
+Programming & Frameworks: Python (Pandas, NumPy, LangChain, OpenCV, TensorFlow, PyTorch, Keras, Scikit-Learn), C#, Java, 
+ASP.NET, HTML/CSS, JavaScript, SQL, Node.js, Go. 
+UI/UX Design Figma, Product Design Lifecycle, High-Fidelity Wireframing, Information Architecture, WCAG Accessibility 
+Guidelines, Design Systems, Prototyping. 
+PROFILE 
+PROFESSIONAL EXPERIENCE 
+TECHNICAL SKILLS 
+
+Page 2 of 2 
+ 
+ 
+Customer Support RAG-Powered Intelligent Chatbot | AMIT Learning May 2026 
+• Enhanced an end-to-end Python RAG deployment parsing documentation text corpus, accelerating data tokenization workflows 
+by 35%. 
+• Fine-tuned custom vector storage frameworks with customized semantic embeddings to yield high-precision outputs. 
+• Integrated MLflow monitoring layers via Azure-hosted REST webhooks to monitor active API transaction performance. 
+Technologies: Python, LangChain, Azure, MLflow, ChromaDB, REST APIs, JSON, ASP.NET. 
+AI-Driven Application Recommendation Engine | Arab Open University June 2024 
+• Produced hybrid recommendation core leveraging collaborative filtering and deep matrix factorization models, driving a 25% spike in 
+prediction accuracy. 
+• Expanded custom data preprocessing loops to clean behavioral tracking datasets and mitigate high matrix sparseness constraints. 
+Technologies: Python, TensorFlow, Keras, NumPy, Pandas, Scikit-Learn, Matrix Factorization, Xamarin, C#. 
+Microservice Telemetry Pipeline & GNN-Driven RCA | NTI Graduation Project Oct 2026 
+• Engineered a Graph Neural Network (GNN) module to map microservice dependency graphs, automating root-cause analysis 
+(RCA) and detecting latency bottlenecks across Open Telemetry traces. 
+• Built a complete monitoring pipeline for Python (FastAPI), Node.js (Express), and Go (Gin) microservices using Open Telemetry SDKs, 
+routing metrics, traces, and logs through an Open Telemetry Collector to Prometheus, Jaeger, and Loki backends with custom Grafana 
+dashboards, fully deployed across local Docker Compose and production Kubernetes environments. 
+Technologies: Graph Neural Networks (GNNs), Open Telemetry, Prometheus, Jaeger, Loki, Grafana, Docker, Kubernetes, Python, Node.js, Go. 
+ 
+ 
+DevOps Engineer Intern — IVolve Technologies Nov 2026  
+AIOps Engineering Specialization – National Telecommunication Institute (NTI) — Hire Ready Initiative Oct 2026  
+Microsoft Machine Learning Engineer Diploma – AMIT Learning – DEPI/MCIT May 2026  
+Postgraduate Diploma in UI/UX Design – Egypt University of Informatics – DEPI/MCIT July 2025  
+Dual Bachelor of Science (Hons) in Computer Science & IT – Arab Open University & The Open University, UK June 2024  
+Advanced Computer Vision Certification – Machinfy 2023  
+Enterprise Workflow Automation Internship & Certification – Orange 2022  
+ 
+Military Status: Exempted Nationality: Egyptian Languages: Arabic (Native), English (Fluent) 
+KEY PROJECTS 
+EDUCATION & CREDENTIALS 
+PERSONAL INFORMATION 
